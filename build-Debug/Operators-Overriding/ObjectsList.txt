@@ -1,0 +1,1 @@
+../build-Debug/Operators-Overriding/main.cpp.o ../build-Debug/Operators-Overriding/Mystring.cpp.o

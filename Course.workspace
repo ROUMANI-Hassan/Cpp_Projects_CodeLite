@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeLite_Workspace Name="Course" Version="10000">
+  <Project Name="Cleaning-Service" Path="Cleaning-Service/Cleaning-Service.project" Active="No"/>
+  <Project Name="Printing-Vector-Elements" Path="Printing-Vector-Elements-/Printing-Vector-Elements-.project" Active="No"/>
+  <Project Name="Favorite-Number" Path="Favorite-Number/Favorite-Number.project" Active="No"/>
+  <Project Name="Currency-Calculator" Path="Currency-Calculator/Currency-Calculator.project" Active="No"/>
+  <Project Name="List_Operations" Path="List_Operations/List_Operations.project" Active="No"/>
+  <Project Name="Substitution-Cipher" Path="Substitution-Cipher/Substitution-Cipher.project" Active="No"/>
+  <Project Name="Modulized-List-Operations" Path="Modulized-List-Operations/Modulized-List-Operations.project" Active="No"/>
+  <Project Name="Array-Multiplication" Path="Array-Multiplication/Array-Multiplication.project" Active="No"/>
+  <Project Name="Movies" Path="Movies/Movies.project" Active="No"/>
+  <Project Name="Operators-Overriding" Path="Operators-Overriding/Operators-Overriding.project" Active="No"/>
+  <Project Name="Inheritence" Path="Inheritence/Inheritence.project" Active="Yes"/>
+  <Project Name="Polymorphic-Bank-Accounts" Path="Polymorphic-Bank-Accounts/Polymorphic-Bank-Accounts.project" Active="No"/>
+  <Project Name="Smart-Pointer-Data-Collector" Path="Smart-Pointer-Data-Collector/Smart-Pointer-Data-Collector.project" Active="No"/>
+  <Project Name="Bank-Account-Exceptions" Path="Bank-Account-Exceptions/Bank-Account-Exceptions.project" Active="No"/>
+  <Project Name="Tour-Price-Table" Path="Tour-Price-Table/Tour-Price-Table.project" Active="No"/>
+  <Project Name="Quiz-Response-Grader" Path="Quiz-Response-Grader/Quiz-Response-Grader.project" Active="No"/>
+  <Project Name="Romeo-and-Juliet-Word-Finder" Path="Romeo-and-Juliet-Word-Finder/Romeo-and-Juliet-Word-Finder.project" Active="No"/>
+  <Project Name="Romeo-and-Juliet-Line-Numbering" Path="Romeo-and-Juliet-Line-Numbering/Romeo-and-Juliet-Line-Numbering.project" Active="No"/>
+  <Project Name="Section19-Challenge5" Path="Section19-Challenge5/Section19-Challenge5.project" Active="No"/>
+  <BuildMatrix>
+    <WorkspaceConfiguration Name="Debug">
+      <Environment/>
+      <Project Name="Cleaning-Service" ConfigName="Debug"/>
+      <Project Name="Printing-Vector-Elements" ConfigName="Debug"/>
+      <Project Name="Favorite-Number" ConfigName="Debug"/>
+      <Project Name="Currency-Calculator" ConfigName="Debug"/>
+      <Project Name="List_Operations" ConfigName="Debug"/>
+      <Project Name="Substitution-Cipher" ConfigName="Debug"/>
+      <Project Name="Modulized-List-Operations" ConfigName="Debug"/>
+      <Project Name="Array-Multiplication" ConfigName="Debug"/>
+      <Project Name="Movies" ConfigName="Debug"/>
+      <Project Name="Operators-Overriding" ConfigName="Debug"/>
+      <Project Name="Inheritence" ConfigName="Debug"/>
+      <Project Name="Polymorphic-Bank-Accounts" ConfigName="Debug"/>
+      <Project Name="Smart-Pointer-Data-Collector" ConfigName="Debug"/>
+      <Project Name="Bank-Account-Exceptions" ConfigName="Debug"/>
+      <Project Name="Tour-Price-Table" ConfigName="Debug"/>
+      <Project Name="Quiz-Response-Grader" ConfigName="Debug"/>
+      <Project Name="Romeo-and-Juliet-Word-Finder" ConfigName="Debug"/>
+      <Project Name="Romeo-and-Juliet-Line-Numbering" ConfigName="Debug"/>
+      <Project Name="Section19-Challenge5" ConfigName="Debug"/>
+    </WorkspaceConfiguration>
+  </BuildMatrix>
+</CodeLite_Workspace>
